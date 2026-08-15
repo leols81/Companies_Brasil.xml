@@ -1,0 +1,447 @@
+<mod name="Famous Company Logo" type="Company" code="EN" createdby="ModTeam" version="1.0.0" photo="_photo.jpg" domain="https://www.tsumods.com" url="download/Companies/English">
+<!--  PRIVATES  -->
+<item id="155" name="CASAS BAHIA">
+<file type="logo" url="logo/_PrivateCompanies/EN/Logo-Ekea.png"/>
+<file type="sign" url="sign/_PrivateCompanies/EN/Sign-Ekea.jpg"/>
+</item>
+<!--  CHEMICAL  -->
+<item id="1" name="BRASKEM">
+<file type="logo" url="logo/Chemical/EN/Logo-1.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-1.jpg"/>
+</item>
+<item id="2" name="ULTRAPAR">
+<file type="logo" url="logo/Chemical/EN/Logo-2.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-2.jpg"/>
+</item>
+<item id="3" name="ELEKEIROZ">
+<file type="logo" url="logo/Chemical/EN/Logo-3.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-3.jpg"/>
+</item>
+<item id="4" name="UNIGEL">
+<file type="logo" url="logo/Chemical/EN/Logo-4.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-4.jpg"/>
+</item>
+<item id="5" name="HYPERA PHARMA">
+<file type="logo" url="logo/Chemical/EN/Logo-5.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-5.jpg"/>
+</item>
+<item id="6" name="EMS">
+<file type="logo" url="logo/Chemical/EN/Logo-6.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-6.jpg"/>
+</item>
+<item id="7" name="ACHE LABORATORIOS">
+<file type="logo" url="logo/Chemical/EN/Logo-7.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-7.jpg"/>
+</item>
+<item id="8" name="BIOLAB">
+<file type="logo" url="logo/Chemical/EN/Logo-8.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-8.jpg"/>
+</item>
+<item id="9" name="PETROBRAS">
+<file type="logo" url="logo/Chemical/EN/Logo-9.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-9.jpg"/>
+</item>
+<item id="10" name="RAIZEN">
+<file type="logo" url="logo/Chemical/EN/Logo-10.png"/>
+<file type="sign" url="sign/Chemical/EN/Sign-10.jpg"/>
+</item>
+<!--  CONSTRUCTION  -->
+<item id="11" name="MRV ENGENHARIA">
+<file type="logo" url="logo/Construction/EN/Logo-1.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-1.jpg"/>
+</item>
+<item id="12" name="CYRELA">
+<file type="logo" url="logo/Construction/EN/Logo-2.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-2.jpg"/>
+</item>
+<item id="13" name="EVEN CONSTRUTORA">
+<file type="logo" url="logo/Construction/EN/Logo-3.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-3.jpg"/>
+</item>
+<item id="14" name="EZTEC">
+<file type="logo" url="logo/Construction/EN/Logo-4.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-4.jpg"/>
+</item>
+<item id="15" name="TRISUL">
+<file type="logo" url="logo/Construction/EN/Logo-5.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-5.jpg"/>
+</item>
+<item id="16" name="HELBOR">
+<file type="logo" url="logo/Construction/EN/Logo-6.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-6.jpg"/>
+</item>
+<item id="17" name="JHSF">
+<file type="logo" url="logo/Construction/EN/Logo-7.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-7.jpg"/>
+</item>
+<item id="18" name="DIRECIONAL ENGENHARIA">
+<file type="logo" url="logo/Construction/EN/Logo-8.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-8.jpg"/>
+</item>
+<item id="19" name="TENDA">
+<file type="logo" url="logo/Construction/EN/Logo-9.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-9.jpg"/>
+</item>
+<item id="20" name="ROSSI RESIDENCIAL">
+<file type="logo" url="logo/Construction/EN/Logo-10.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-10.jpg"/>
+</item>
+<item id="21" name="PDG REALTY">
+<file type="logo" url="logo/Construction/EN/Logo-11.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-11.jpg"/>
+</item>
+<item id="22" name="GAFISA">
+<file type="logo" url="logo/Construction/EN/Logo-12.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-12.jpg"/>
+</item>
+<item id="23" name="WTORRE">
+<file type="logo" url="logo/Construction/EN/Logo-13.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-13.jpg"/>
+</item>
+<item id="24" name="METODO ENGENHARIA">
+<file type="logo" url="logo/Construction/EN/Logo-14.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-14.jpg"/>
+</item>
+<item id="25" name="ANDRADE GUTIERREZ">
+<file type="logo" url="logo/Construction/EN/Logo-15.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-15.jpg"/>
+</item>
+<item id="26" name="CAMARGO CORREA">
+<file type="logo" url="logo/Construction/EN/Logo-16.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-16.jpg"/>
+</item>
+<item id="27" name="QUEIROZ GALVAO">
+<file type="logo" url="logo/Construction/EN/Logo-17.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-17.jpg"/>
+</item>
+<item id="28" name="NOVONOR">
+<file type="logo" url="logo/Construction/EN/Logo-18.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-18.jpg"/>
+</item>
+<item id="29" name="CONSTRUTORA OAS">
+<file type="logo" url="logo/Construction/EN/Logo-19.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-19.jpg"/>
+</item>
+<item id="30" name="MOTA-ENGIL BRASIL">
+<file type="logo" url="logo/Construction/EN/Logo-20.png"/>
+<file type="sign" url="sign/Construction/EN/Sign-20.jpg"/>
+</item>
+<!--  ELECTRONICS  -->
+<item id="145" name="POSITIVO TECNOLOGIA">
+<file type="logo" url="logo/Electronics/EN/Logo-1.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-1.jpg"/>
+</item>
+<item id="146" name="WEG">
+<file type="logo" url="logo/Electronics/EN/Logo-2.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-2.jpg"/>
+</item>
+<item id="147" name="MULTILASER">
+<file type="logo" url="logo/Electronics/EN/Logo-3.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-3.jpg"/>
+</item>
+<item id="148" name="GRADIENTE">
+<file type="logo" url="logo/Electronics/EN/Logo-4.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-4.jpg"/>
+</item>
+<item id="149" name="SEMP TOSHIBA">
+<file type="logo" url="logo/Electronics/EN/Logo-5.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-5.jpg"/>
+</item>
+<item id="150" name="ITAUTEC">
+<file type="logo" url="logo/Electronics/EN/Logo-6.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-6.jpg"/>
+</item>
+<item id="151" name="CCE">
+<file type="logo" url="logo/Electronics/EN/Logo-7.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-7.jpg"/>
+</item>
+<item id="152" name="PHILCO">
+<file type="logo" url="logo/Electronics/EN/Logo-8.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-8.jpg"/>
+</item>
+<item id="153" name="BRITANIA">
+<file type="logo" url="logo/Electronics/EN/Logo-9.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-9.jpg"/>
+</item>
+<item id="154" name="MONDIAL">
+<file type="logo" url="logo/Electronics/EN/Logo-10.png"/>
+<file type="sign" url="sign/Electronics/EN/Sign-10.jpg"/>
+</item>
+<!--  FARM  -->
+<item id="156" name="JBS">
+<file type="logo" url="logo/Food/EN/Logo-4.png"/>
+<file type="sign" url="sign/Food/EN/Sign-4.jpg"/>
+</item>
+<item id="157" name="VIGOR ALIMENTOS">
+<file type="logo" url="logo/Food/EN/Logo-6.png"/>
+<file type="sign" url="sign/Food/EN/Sign-6.jpg"/>
+</item>
+<item id="158" name="DANONE BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-7.png"/>
+<file type="sign" url="sign/Food/EN/Sign-7.jpg"/>
+</item>
+<item id="159" name="M. DIAS BRANCO">
+<file type="logo" url="logo/Food/EN/Logo-8.png"/>
+<file type="sign" url="sign/Food/EN/Sign-8.jpg"/>
+</item>
+<item id="160" name="CAMIL ALIMENTOS">
+<file type="logo" url="logo/Food/EN/Logo-16.png"/>
+<file type="sign" url="sign/Food/EN/Sign-16.jpg"/>
+</item>
+<item id="161" name="MINERVA FOODS">
+<file type="logo" url="logo/Food/EN/Logo-18.png"/>
+<file type="sign" url="sign/Food/EN/Sign-18.jpg"/>
+</item>
+<item id="162" name="PERDIGAO">
+<file type="logo" url="logo/Food/EN/Logo-19.png"/>
+<file type="sign" url="sign/Food/EN/Sign-19.jpg"/>
+</item>
+<item id="163" name="SADIA">
+<file type="logo" url="logo/Food/EN/Logo-20.png"/>
+<file type="sign" url="sign/Food/EN/Sign-20.jpg"/>
+</item>
+<!--  FOOD  -->
+<item id="31" name="BRF">
+<file type="logo" url="logo/Food/EN/Logo-1.png"/>
+<file type="sign" url="sign/Food/EN/Sign-1.jpg"/>
+</item>
+<item id="32" name="COCA-COLA BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-2.png"/>
+<file type="sign" url="sign/Food/EN/Sign-2.jpg"/>
+</item>
+<item id="33" name="BAUDUCCO">
+<file type="logo" url="logo/Food/EN/Logo-3.png"/>
+<file type="sign" url="sign/Food/EN/Sign-3.jpg"/>
+</item>
+<item id="34" name="JBS">
+<file type="logo" url="logo/Food/EN/Logo-4.png"/>
+<file type="sign" url="sign/Food/EN/Sign-4.jpg"/>
+</item>
+<item id="35" name="NESTLE BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-5.png"/>
+<file type="sign" url="sign/Food/EN/Sign-5.jpg"/>
+</item>
+<item id="36" name="VIGOR ALIMENTOS">
+<file type="logo" url="logo/Food/EN/Logo-6.png"/>
+<file type="sign" url="sign/Food/EN/Sign-6.jpg"/>
+</item>
+<item id="37" name="DANONE BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-7.png"/>
+<file type="sign" url="sign/Food/EN/Sign-7.jpg"/>
+</item>
+<item id="38" name="M. DIAS BRANCO">
+<file type="logo" url="logo/Food/EN/Logo-8.png"/>
+<file type="sign" url="sign/Food/EN/Sign-8.jpg"/>
+</item>
+<item id="39" name="COPACOL">
+<file type="logo" url="logo/Food/EN/Logo-9.png"/>
+<file type="sign" url="sign/Food/EN/Sign-9.jpg"/>
+</item>
+<item id="40" name="UNILEVER BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-10.png"/>
+<file type="sign" url="sign/Food/EN/Sign-10.jpg"/>
+</item>
+<item id="41" name="GAROTO">
+<file type="logo" url="logo/Food/EN/Logo-11.png"/>
+<file type="sign" url="sign/Food/EN/Sign-11.jpg"/>
+</item>
+<item id="42" name="INDAIA">
+<file type="logo" url="logo/Food/EN/Logo-12.png"/>
+<file type="sign" url="sign/Food/EN/Sign-12.jpg"/>
+</item>
+<item id="43" name="KRAFT HEINZ BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-13.png"/>
+<file type="sign" url="sign/Food/EN/Sign-13.jpg"/>
+</item>
+<item id="44" name="CARGILL BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-14.png"/>
+<file type="sign" url="sign/Food/EN/Sign-14.jpg"/>
+</item>
+<item id="45" name="JOSAPAR (TIO JOAO)">
+<file type="logo" url="logo/Food/EN/Logo-15.png"/>
+<file type="sign" url="sign/Food/EN/Sign-15.jpg"/>
+</item>
+<item id="46" name="CAMIL ALIMENTOS">
+<file type="logo" url="logo/Food/EN/Logo-16.png"/>
+<file type="sign" url="sign/Food/EN/Sign-16.jpg"/>
+</item>
+<item id="47" name="AMBEV">
+<file type="logo" url="logo/Food/EN/Logo-17.png"/>
+<file type="sign" url="sign/Food/EN/Sign-17.jpg"/>
+</item>
+<item id="48" name="MINERVA FOODS">
+<file type="logo" url="logo/Food/EN/Logo-18.png"/>
+<file type="sign" url="sign/Food/EN/Sign-18.jpg"/>
+</item>
+<item id="49" name="PERDIGAO">
+<file type="logo" url="logo/Food/EN/Logo-19.png"/>
+<file type="sign" url="sign/Food/EN/Sign-19.jpg"/>
+</item>
+<item id="50" name="SADIA">
+<file type="logo" url="logo/Food/EN/Logo-20.png"/>
+<file type="sign" url="sign/Food/EN/Sign-20.jpg"/>
+</item>
+<item id="51" name="HERSHEY DO BRASIL">
+<file type="logo" url="logo/Food/EN/Logo-21.png"/>
+<file type="sign" url="sign/Food/EN/Sign-21.jpg"/>
+</item>
+<!--  FORESTRY  -->
+<item id="52" name="DURATEX">
+<file type="logo" url="logo/Forestry/EN/Logo-1.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-1.jpg"/>
+</item>
+<item id="53" name="SUZANO">
+<file type="logo" url="logo/Forestry/EN/Logo-2.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-2.jpg"/>
+</item>
+<item id="54" name="ELDORADO BRASIL">
+<file type="logo" url="logo/Forestry/EN/Logo-3.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-3.jpg"/>
+</item>
+<item id="55" name="BRACELL">
+<file type="logo" url="logo/Forestry/EN/Logo-4.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-4.jpg"/>
+</item>
+<item id="56" name="CMPC CELULOSE RIOGRANDENSE">
+<file type="logo" url="logo/Forestry/EN/Logo-5.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-5.jpg"/>
+</item>
+<item id="57" name="IRANI PAPEL E CELULOSE">
+<file type="logo" url="logo/Forestry/EN/Logo-6.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-6.jpg"/>
+</item>
+<item id="58" name="MELHORAMENTOS FLORESTAL">
+<file type="logo" url="logo/Forestry/EN/Logo-7.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-7.jpg"/>
+</item>
+<item id="59" name="KLABIN">
+<file type="logo" url="logo/Forestry/EN/Logo-8.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-8.jpg"/>
+</item>
+<item id="60" name="CENIBRA">
+<file type="logo" url="logo/Forestry/EN/Logo-9.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-9.jpg"/>
+</item>
+<item id="61" name="INTERNATIONAL PAPER DO BRASIL">
+<file type="logo" url="logo/Forestry/EN/Logo-10.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-10.jpg"/>
+</item>
+<item id="62" name="FIBRIA">
+<file type="logo" url="logo/Forestry/EN/Logo-11.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-11.jpg"/>
+</item>
+<item id="63" name="BERNECK">
+<file type="logo" url="logo/Forestry/EN/Logo-12.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-12.jpg"/>
+</item>
+<item id="64" name="ARAUCO DO BRASIL">
+<file type="logo" url="logo/Forestry/EN/Logo-13.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-13.jpg"/>
+</item>
+<item id="65" name="PLANTAR">
+<file type="logo" url="logo/Forestry/EN/Logo-14.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-14.jpg"/>
+</item>
+<item id="66" name="TIMBERTECH">
+<file type="logo" url="logo/Forestry/EN/Logo-15.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-15.jpg"/>
+</item>
+<item id="67" name="GUARARAPES FLORESTAL">
+<file type="logo" url="logo/Forestry/EN/Logo-16.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-16.jpg"/>
+</item>
+<item id="68" name="LOSANGO FLORESTAL">
+<file type="logo" url="logo/Forestry/EN/Logo-17.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-17.jpg"/>
+</item>
+<item id="69" name="REMASA FLORESTAL">
+<file type="logo" url="logo/Forestry/EN/Logo-18.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-18.jpg"/>
+</item>
+<item id="70" name="VALLOUREC FLORESTAL">
+<file type="logo" url="logo/Forestry/EN/Logo-19.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-19.jpg"/>
+</item>
+<item id="71" name="MADEIREIRA CIKEL">
+<file type="logo" url="logo/Forestry/EN/Logo-20.png"/>
+<file type="sign" url="sign/Forestry/EN/Sign-20.jpg"/>
+</item>
+<!--  LOGISTIC  -->
+<item id="72" name="CORREIOS">
+<file type="logo" url="logo/Logistic/EN/Logo-1.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-1.jpg"/>
+</item>
+<item id="73" name="JSL LOGISTICA">
+<file type="logo" url="logo/Logistic/EN/Logo-2.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-2.jpg"/>
+</item>
+<item id="74" name="AZUL CARGO">
+<file type="logo" url="logo/Logistic/EN/Logo-3.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-3.jpg"/>
+</item>
+<item id="75" name="TOTAL EXPRESS">
+<file type="logo" url="logo/Logistic/EN/Logo-4.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-4.jpg"/>
+</item>
+<item id="76" name="PORTO DE SANTOS">
+<file type="logo" url="logo/Logistic/EN/Logo-5.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-5.jpg"/>
+</item>
+<item id="77" name="RAPIDAO COMETA">
+<file type="logo" url="logo/Logistic/EN/Logo-6.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-6.jpg"/>
+</item>
+<item id="78" name="BRASPRESS">
+<file type="logo" url="logo/Logistic/EN/Logo-7.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-7.jpg"/>
+</item>
+<item id="79" name="JAMEF">
+<file type="logo" url="logo/Logistic/EN/Logo-8.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-8.jpg"/>
+</item>
+<item id="80" name="LATAM CARGO BRASIL">
+<file type="logo" url="logo/Logistic/EN/Logo-9.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-9.jpg"/>
+</item>
+<item id="81" name="PORTO DE PARANAGUA">
+<file type="logo" url="logo/Logistic/EN/Logo-10.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-10.jpg"/>
+</item>
+<item id="82" name="PATRUS TRANSPORTES">
+<file type="logo" url="logo/Logistic/EN/Logo-11.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-11.jpg"/>
+</item>
+<item id="83" name="WILSON SONS">
+<file type="logo" url="logo/Logistic/EN/Logo-12.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-12.jpg"/>
+</item>
+<item id="84" name="TNT MERCURIO">
+<file type="logo" url="logo/Logistic/EN/Logo-13.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-13.jpg"/>
+</item>
+<item id="85" name="LOCALIZA">
+<file type="logo" url="logo/Logistic/EN/Logo-14.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-14.jpg"/>
+</item>
+<item id="86" name="GOL LINHAS AEREAS CARGO">
+<file type="logo" url="logo/Logistic/EN/Logo-15.png"/>
+<file type="sign" url="sign/Logistic/EN/Sign-15.jpg"/>
+</item>
+<!--  PORT  -->
+<item id="140" name="LOG-IN LOGISTICA">
+<file type="logo" url="logo/Port/EN/Logo-1.png"/>
+<file type="sign" url="sign/Port/EN/Sign-1.jpg"/>
+</item>
+<item id="141" name="ALIANCA NAVEGACAO">
+<file type="logo" url="logo/Port/EN/Logo-2.png"/>
+<file type="sign" url="sign/Port/EN/Sign-2.jpg"/>
+</item>
+<item id="142" name="SANTOS BRASIL">
+<file type="logo" url="logo/Port/EN/Logo-3.png"/>
+<file type="sign" url="sign/Port/EN/Sign-3.jpg"/>
+</item>
+<item id="143" name="PORTO DE PARANAGUA">
+<file type="logo" url="logo/Port/EN/Logo-4.png"/>
+<file type="sign" url="sign/Port/EN/Sign-4.jpg"/>
+</item>
+<item id="144" name="PORTO DE SANTOS">
